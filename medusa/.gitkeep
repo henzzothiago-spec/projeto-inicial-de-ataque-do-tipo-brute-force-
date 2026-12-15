@@ -1,1 +1,12 @@
-
+Neste projeto, o Medusa será abordado para compreender:
+- Funcionamento de autenticação em serviços de rede.
+- Diferença entre autenticação individual e password spraying.
+- Importância das políticas de senhas.
+- Controle de tentativas de autenticação.
+- Riscos relacionados à exposição de credenciais.
+- Identificação de tentativas suspeitas nos registros do sistema.
+comandos usados:
+echo -e " password\n123456\nwelcome\nmsfadmin' > senhas_spray.txt
+echo -e " user\nmsfadmin\nservice" > smb_users.txt
+comando enum4linux -a + ip da maquina | tee enum4_output.txt
+smbclient -L //ip da maquina alvo -U nome de usuario(apos isso so colocar a senha obtida)
