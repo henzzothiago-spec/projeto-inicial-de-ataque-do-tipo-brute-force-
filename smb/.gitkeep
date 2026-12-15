@@ -1,1 +1,11 @@
+Análise do serviço SMB
+O protocolo SMB permite compartilhamento de arquivos e recursos em redes.
 
+Durante o laboratório, será realizada uma análise defensiva considerando:
+- Disponibilidade do serviço.
+- Exposição de compartilhamentos.
+- Configurações de permissões.
+- Acesso anônimo ou indevido.
+- Políticas de autenticação.
+- Registros de acesso.
+Ferramenta utilizada: SMBClient.
