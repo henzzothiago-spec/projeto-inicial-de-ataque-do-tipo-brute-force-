@@ -10,4 +10,4 @@ Durante o desenvolvimento serão abordados:
 - Funcionamento de listas de usuários e senhas.
 - Estudo conceitual de ataques de força bruta e password spraying.
 - Utilização do Medusa em contexto de laboratório autorizado, com foco na compreensão dos riscos.
-- Identificação de medidas de proteção contra tentativas de autenticação indevid
+- Identificação de medidas de proteção contra tentativas de autenticação indevid.
