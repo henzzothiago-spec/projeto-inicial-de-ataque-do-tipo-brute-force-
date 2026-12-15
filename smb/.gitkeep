@@ -1,6 +1,7 @@
 Análise do serviço SMB
 O protocolo SMB permite compartilhamento de arquivos e recursos em redes.
-
+comando enum4linux -a + ip da maquina | tee enum4_output.txt
+smbclient -L //ip da maquina alvo -U nome de usuario(apos isso so colocar a senha obtida), comandinho usavdo tava testar o acesso utilizando smb
 Durante o laboratório, será realizada uma análise defensiva considerando:
 - Disponibilidade do serviço.
 - Exposição de compartilhamentos.
