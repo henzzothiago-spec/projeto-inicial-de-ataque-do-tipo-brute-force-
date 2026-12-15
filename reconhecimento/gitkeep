@@ -1,1 +1,7 @@
-
+O Nmap será utilizado para identificar dispositivos e serviços disponibilizados pelo ambiente de laboratório.
+Comando	Finalidade
+nmap -sV <IP>	/ Identificação das versões dos serviços.
+nmap -p 21,22,80,139,445 <IP>	/ Verificação de portas específicas.
+nmap -Pn <IP>	/ Análise sem descoberta prévia por ping.
+nmap -6 <IPV6>	/ Análise de endereço IPv6.
+nmap -sn <REDE/CIDR>	/ Descoberta de dispositivos na rede
