@@ -1,1 +1,7 @@
-
+Assunto /	Conteúdo
+Brute Force	/Riscos de autenticação sem proteção adequada.
+SQL Injection 	/Falhas na validação de consultas.
+XSS	 /Vulnerabilidades de scripts entre usuários.
+CSRF	 /Requisições não autorizadas.
+File Inclusion	 /Inclusão indevida de arquivos.
+Authentication	 /Falhas nos mecanismos de autenticação.
