@@ -1,0 +1,38 @@
+# Máquinas Virtuais (VirtualBox / VMware) - arquivos muito pesados
+*.vdi
+*.vmdk
+*.vmdk.gz
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+*.iso
+Logs/
+
+# Wordlists grandes (ex: rockyou.txt) - mantenha apenas as fictícias de teste
+rockyou.txt
+*.dic
+*.wordlist
+
+# Capturas de rede e arquivos temporários de ferramentas
+*.pcap
+*.pcapng
+*.cap
+*.tmp
+*.log
+
+# Arquivos sensíveis / credenciais locais
+.env
+*.key
+*.pem
+
+# Sistema Operacional (Linux / Windows / macOS)
+*~
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / IDEs
+.vscode/
+.idea/
