@@ -1,1 +1,12 @@
+Medidas de proteção
+Um dos principais objetivos do laboratório é compreender como reduzir os riscos relacionados às tentativas indevidas de autenticação.
 
+Medidas importantes:
+- Implementação de senhas fortes.
+- Política de bloqueio ou limitação de tentativas.
+- Monitoramento de logs.
+- Autenticação multifator (MFA).
+- Desativação de serviços desnecessários.
+- Restrição de acesso aos compartilhamentos SMB.
+- Atualização dos serviços e sistemas.
+- Segmentação de rede.
