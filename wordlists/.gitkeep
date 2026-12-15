@@ -1,1 +1,15 @@
-
+As wordlists são arquivos de texto  que foram utilizados para autenticação e auditoria de credenciais por finalidades:
+wordlists/
+├── users.txt
+├── passwords.txt
+├── smb_users.txt
+└── senhas_spray.txt
+exemplo de retorno:
+# users.txt
+usuario_teste_01
+usuario_teste_02
+usuario_teste_03
+# passwords.txt
+CREDENCIAL_DE_TESTE_01
+CREDENCIAL_DE_TESTE_02
+CREDENCIAL_DE_TESTE_03
