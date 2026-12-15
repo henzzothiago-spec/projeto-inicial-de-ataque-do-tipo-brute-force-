@@ -1,1 +1,21 @@
-
+Máquina 01 — Kali Linux
+Máquina de análise
+- Sistema operacional: Kali Linux.
+- Memória RAM: 2048 MB.
+- Processadores: 2.
+- Armazenamento: 25 GB.
+- Controladora: SATA (.vdi).
+- Rede: Host-Only / Internal Network.
+Máquina 02 — Metasploitable
+Máquina vulnerável
+- Sistema operacional: Metasploitable.
+- Memória RAM: 1024 MB.
+- Processadores: 1.
+- Armazenamento: 8 GB.
+- Controladora: SATA (.vmdk).
+- Rede: Host-Only / Internal Network.
+Máquina/Aplicação 03 — DVWA
+Aplicação web vulnerável
+- Ambiente: Damn Vulnerable Web Application.
+- Finalidade: estudo de segurança em aplicações web.
+- Análise de autenticação e vulnerabilidades web.
